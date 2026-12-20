@@ -1,0 +1,1 @@
+{"description":"Tavolo da gioco digitale condiviso: fiches virtuali, puntate, piatto e conti finali per i giochi di carte in compagnia. Niente soldi veri nell'app.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"tavolo-digitale","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
